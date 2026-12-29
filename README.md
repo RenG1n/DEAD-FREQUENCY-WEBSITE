@@ -2,11 +2,11 @@
 
 Static analog-horror landing page for DEAD FREQUENCY. Built for GitHub Pages; no backend, build step, or paid hosting required.
 
-## Publish with GitHub Pages
+## Publish with GitHub Pages (one-time setup)
 1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch **main** and folder **/(root)**, then Save.
-4. Wait for the Pages deployment. The site URL will be:
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. The workflow at `.github/workflows/pages.yml` deploys the site automatically on every push to `main`.
+4. Check the **Actions** tab for the deployment result. The expected URL is:
    https://reng1n.github.io/DEAD-FREQUENCY-WEBSITE/
 
 ## Content
